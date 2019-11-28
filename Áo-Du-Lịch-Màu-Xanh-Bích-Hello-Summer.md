@@ -1,0 +1,1 @@
+Mẫu áo du lịch màu xanh bích hello summer. Màu sắc tươi trẻ và hình in độc đáo chắc chắn sẽ là trang phục giúp bạn có thể sống ảo với những bức hình nghìn like. Cùng khám phá mẫu đồng phục này tại:  https://www.bici.vn/p/ao-du-lich-mau-xanh-bich-hello-summer.html
