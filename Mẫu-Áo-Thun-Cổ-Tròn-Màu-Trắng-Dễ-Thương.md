@@ -1,0 +1,2 @@
+Bạn đã nghe tin gì "HOT" chưa?
+Có một mẫu áo đang được săn đón tại đồng phục BiCi đấy! Mẫu áo thun đồng phục cổ tròn màu trắng dễ thương được với hình in đơn giản. Cùng khám phá mẫu  áo này tại:  https://www.bici.vn/p/ao-thun-co-tron-mau-trang-de-thuong.html
