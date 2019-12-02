@@ -1,0 +1,1 @@
+Mẫu áo đồng phục du lịch màu vàng chanh xe đạp với kiểu đơn giản. Hình in được thiết kế dễ thương và kỹ thuật in lụa sẽ đem đến cho bạn một chiếc áo đáng yêu trong kỳ nghỉ du lịch. Cùng xem mẫu áo này tại: https://www.bici.vn/p/ao-du-lich-vang-chanh-xe-dap.html
